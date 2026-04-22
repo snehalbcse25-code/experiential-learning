@@ -1,0 +1,240 @@
+head>
+<title>Computer Science Department</title>
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: pink;
+}
+
+/* Header */
+header {
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Navigation */
+nav {
+    background-color: skyblue;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/* Section */
+section {
+    padding: 20px;
+}
+
+h2 {
+    color: Black;
+}
+
+/* Faculty List */
+.faculty-list {
+    list-style: none;
+    padding: 0;
+}
+
+.faculty-list li {
+    margin: 10px 0;
+}
+
+/* Faculty Details */
+.details {
+    display: none;
+    background-color: lightblue;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.details:target {
+    display: block;
+}
+
+/* Research Cards */
+.card {
+    background-color: lightblue;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Table */
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: red;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: lightgreen;
+}
+
+/* Footer */
+footer {
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Computer Science Department</h1>
+<p>Welcome to our department website</p>
+</header>
+<nav>
+<a href="#faculty">Faculty</a>
+<a href="#research">Research</a>
+<a href="#timetable">Timetable</a>
+</nav>
+<hr>
+<section id="faculty">
+<h2>Faculty Directory</h2>
+<ul class="faculty-list">
+<li><a href="#f1">Vinod Suple</a></li>
+<li><a href="#f2">Abhijit Thakur</a></li>
+<li><a href="#f3">Nilesh Zalke</a></li>
+<li><a href="#f4">Arshiya Khatib</a></li>
+</ul>
+</section>
+<section>
+<div id="f1" class="details">
+<h3>Vinod Suple</h3>
+<p><b>Designation:</b> Head of department</p>
+<p><b>Qualification:</b> B.E</p>
+<p><b>Experience:</b> 0.9+ Years</p>
+<p><b>Email:</b> vinodsuple@sbjit.edu.in</p>
+<p><b>Area of Interest:</b> Databases, Data Structure & Algorithms, Programming, Embedded Systems</p>
+</div>
+<div id="f2" class="details">
+<h3>Abhijit Thakur</h3>
+<p><b>Designation:</b> Assistant Professor</p>
+<p><b>Qualification:</b> B.E, M.Tech (CSE)</p>
+<p><b>Experience:</b> 7+ Years</p>
+<p><b>Email:</b> mayurkadu@sbjit.edu.in</p>
+<p><b>Area of Interest:</b> Web Development, Javascript, C, Salesforce (CRM), Cloud Computing, Android, AI</p>
+</div>
+
+<div id="f3" class="details">
+<h3>Nilesh Zalke</h3>
+<p><b>Designation:</b> Teaching Assistant</p>
+<p><b>Qualification:</b> B.E</p>
+<p><b>Experience:</b> 1.5+ Years</p>
+<p><b>Email:</b> surajmahajan@sbjit.edu.in</p>
+<p><b>Area of Interest:</b>Chemistry</p>
+</div>
+
+<div id="f4" class="details">
+<h4>Arshiya Khatib</h4>
+<p><b>Designation:</b> Teaching Assistant</p>
+<p><b>Qualification:</b> B.E</p>
+<p><b>Experience:</b> 1.5+ Years</p>
+<p><b>Email:</b> surajmahajan@sbjit.edu.in</p>
+<p><b>Area of Interest:</b> C, Python, IoT, Embedded System</p>
+</div>
+</section>
+<hr>
+<section id="research">
+<h2>Research Highlights</h2>
+<div class="card">
+<p>Artificial Intelligence and Machine Learning</p>
+</div>
+<div class="card">
+<p>Cloud Computing and Distributed Systems</p>
+</div>
+<div class="card">
+<p>Internet of Things (IoT)</p>
+</div>
+<div class="card">
+<p>Cyber Security and Ethical Hacking</p>
+</div>
+<div class="card">
+<p>Data Science and Big Data Analytics</p>
+</div>
+</section>
+<hr>
+<section id="timetable">
+<h2>Timetable</h2>
+<div class="table-box">
+<table>
+<tr>
+<th>Day</th>
+<th>10:30-11:30</th>
+<th>11:30-12:30</th>
+<th>12:30-1:30</th>
+</tr>
+
+<tr>
+<td>Monday</td>
+<td>ICLA</td>
+<td>LLC</td>
+<td>CE</td>
+</tr>
+
+<tr>
+<td>Tuesday</td>
+<td>SMP</td>
+<td>CFE</td>
+<td>EELab</td>
+</tr>
+
+<tr>
+<td>Wednesday</td>
+<td>EE</td>
+<td>Math</td>
+<td>Chem.</td>
+</tr>
+<tr>
+<td>Thursday</td>
+<td>LLC2</td>
+<td>ICLA</td>
+<td>TG</td>
+</tr>
+<tr>
+<td>Friday</td>
+<td>CE</td>
+<td>SMP</td>
+<td>EE</td>
+</tr>
+<tr>
+<td>Saturday</td>
+<td>EEL</td>
+<td>ICLA</td>
+<td>Web Designing</td>
+</tr>
+
+</table>
+</section>
+
+<footer>
+<p>© 2025 Computer Science Department</p>
+</footer>
+</body>
+</html>
